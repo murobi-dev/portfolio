@@ -3,3 +3,6 @@ dist
 .vercel
 .DS_Store
 *.local
+
+# CV source and PDF hold private contact details; never push them to the public repo.
+cv/
