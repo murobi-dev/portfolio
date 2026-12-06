@@ -5,10 +5,11 @@ import { Socials } from './components/Socials'
 import { StackRow } from './components/StackRow'
 import { WorkList } from './components/WorkList'
 import { usePointerGlow } from './hooks/usePointerGlow'
-import { profile } from './content'
+import { profile, work } from './content'
 
 // One ordered cascade for the whole page, in milliseconds. Reading them in a
 // single place is the only way to keep the rhythm even.
+const WORK_STEP = 70
 const delay = {
   avatar: 0,
   stack: 90,
@@ -16,9 +17,10 @@ const delay = {
   bio: 250,
   actions: 330,
   work: 410,
-  socials: 620,
-  seal: 700,
 }
+// The footer follows the last work entry, however many there are.
+delay.socials = delay.work + work.length * WORK_STEP
+delay.seal = delay.socials + 80
 
 const at = (ms) => ({ '--d': `${ms}ms` })
 
@@ -76,7 +78,7 @@ export default function App() {
           {profile.available && <AvailabilityPill style={at(delay.actions + 60)} />}
         </div>
 
-        <WorkList baseDelay={delay.work} />
+        <WorkList baseDelay={delay.work} step={WORK_STEP} />
 
         <footer className="mt-auto flex items-end justify-between gap-6 pt-16">
           <Socials style={at(delay.socials)} />

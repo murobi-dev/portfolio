@@ -11,7 +11,7 @@ export const profile = {
     { text: 'AI-Native', keep: true },
     { text: ' Product Designer & Developer.' },
   ],
-  bio: 'Founder and designer with 5+ years building UI/UX for crypto and fintech products. Runs Vemura Studio end-to-end, from Figma design through shipped code, using AI as a core part of build process. Founding designer at Nomos Trade.',
+  bio: 'Designer with 5+ years building UI/UX and motion for crypto and fintech products, from Figma design through shipped code, using AI as a core part of the build process. Creative director at Nomos Trade.',
   available: true,
 }
 
@@ -26,27 +26,42 @@ export const stack = [
   { id: 'claude', label: 'Claude', href: 'https://claude.com' },
 ]
 
+// Newest first. Keep each summary to two lines at the 480px measure.
 export const work = [
   {
     id: 'nomos',
     name: 'Nomos Trade',
     period: '2025 - Present',
     summary:
-      'Founding designer of a prediction market trading terminal. Where I shaped the brand’s identity from the ground up. Integrating Polymarket, Gemini and Kalshi.',
+      'Creative director of a prediction market trading terminal integrating Polymarket, Gemini and Kalshi. I shaped the brand, from the product to its motion films.',
   },
   {
-    id: 'vemura',
-    name: 'Vemura Studio',
-    period: '2025 - Present',
+    id: 'fundingpredicts',
+    name: 'Funding Predicts',
+    period: 'Aug - Sep 2026',
     summary:
-      'A design studio serving multiple industries across platforms, including fintech, real estates, restaurants, beauty, fashion and more.',
+      'Partner in a funded-trader program for prediction markets, where traders pass a challenge on Polymarket prices, then trade with the firm’s capital.',
+  },
+  {
+    id: 'rwa',
+    name: 'RWA.wtf',
+    period: 'Jul 2026',
+    summary:
+      'Worked on the frontend design of RWA.wtf, a perpetuals trading terminal where traders go long or short on real-world assets.',
+  },
+  {
+    id: 'cypherpunk',
+    name: 'Cypherpunk',
+    period: 'Jun 2026',
+    summary:
+      'Designed the website for Cypherpunk Technologies, a Nasdaq-listed company building its treasury and privacy tech around Zcash.',
   },
   {
     id: 'freelance',
     name: 'Freelance Work',
     period: '2020 - Present',
     summary:
-      'Worked freelance across the crypto and fintech space, clients include Glint, RWA.wtf, Cypherpunk, VPNUS VPN, Today Social and more.',
+      'Worked freelance across the crypto and fintech space, clients include Glint, VPNUS VPN, Today Social and more.',
   },
 ]
 
