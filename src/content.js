@@ -30,6 +30,7 @@ export const stack = [
 export const work = [
   {
     id: 'nomos',
+    href: 'https://nomos.trade',
     name: 'Nomos Trade',
     period: '2025 - Present',
     summary:
@@ -37,6 +38,7 @@ export const work = [
   },
   {
     id: 'fundingpredicts',
+    href: 'https://fundingpredicts.com',
     name: 'Funding Predicts',
     period: 'Aug - Sep 2026',
     summary:
@@ -44,6 +46,7 @@ export const work = [
   },
   {
     id: 'rwa',
+    href: 'https://rwa.wtf',
     name: 'RWA.wtf',
     period: 'Jul 2026',
     summary:
@@ -51,6 +54,7 @@ export const work = [
   },
   {
     id: 'cypherpunk',
+    href: 'https://cypherpunk.com',
     name: 'Cypherpunk',
     period: 'Jun 2026',
     summary:
@@ -58,12 +62,37 @@ export const work = [
   },
   {
     id: 'freelance',
+    href: 'https://www.figma.com/design/2vpMHvucfgrpu7K6yvizWc/Muro-s-Portfolio',
     name: 'Freelance Work',
     period: '2020 - Present',
     summary:
       'Worked freelance across the crypto and fintech space, clients include Glint, VPNUS VPN, Today Social and more.',
   },
 ]
+
+// Films live in public/motion as 720p H.264 with the moov atom up front, so they
+// start playing before the whole file arrives.
+export const motion = {
+  title: 'Recent motion work',
+  description:
+    'Short brand films I designed and animated for Nomos, from the app teaser to the launch of its community channels.',
+  videos: [
+    {
+      id: 'nomos-app-teaser',
+      title: 'Nomos app teaser',
+      duration: '0:23',
+      src: '/motion/nomos-app-teaser.mp4',
+      poster: '/motion/nomos-app-teaser.jpg',
+    },
+    {
+      id: 'nomos-channels',
+      title: 'Nomos community channels',
+      duration: '0:12',
+      src: '/motion/nomos-channels.mp4',
+      poster: '/motion/nomos-channels.jpg',
+    },
+  ],
+}
 
 export const socials = [
   { id: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/in/ladslausmurobi' },

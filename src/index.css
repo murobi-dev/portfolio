@@ -334,6 +334,62 @@
   transition: color 0.45s var(--ease-out-soft);
 }
 
+/* The arrow sits quiet beside each name and leans out on hover. */
+.work-link {
+  transition: color 0.35s var(--ease-out-soft);
+}
+
+.work-arrow {
+  opacity: 0.35;
+  transition:
+    opacity 0.35s var(--ease-out-soft),
+    transform 0.45s var(--ease-out-expo);
+}
+
+/* ----------------------------------------------------------------- motion */
+
+.film-frame {
+  /* A hairline drawn inside the frame, so dark films keep an edge on #fafafa. */
+  box-shadow:
+    inset 0 0 0 1px rgba(0, 0, 0, 0.06),
+    0 1px 2px rgba(0, 0, 0, 0.04),
+    0 12px 24px -14px rgba(0, 0, 0, 0.35);
+  transition:
+    transform 0.6s var(--ease-out-expo),
+    box-shadow 0.6s var(--ease-out-expo);
+}
+
+.film-video {
+  transition: transform 0.9s var(--ease-out-expo);
+}
+
+.film-control {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 9999px;
+  color: #fff;
+  background: rgba(18, 18, 18, 0.5);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    transform 0.45s var(--ease-out-expo);
+}
+
+.film-control[aria-pressed='true'] {
+  color: var(--color-ink);
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.film-control:active {
+  transform: scale(0.9);
+  transition-duration: 90ms;
+}
+
 /* ---------------------------------------------------------------- socials */
 
 .social-link {
@@ -411,6 +467,35 @@
 
   .work-item:hover .work-summary {
     color: rgba(18, 18, 18, 0.72);
+  }
+
+  .work-link:hover {
+    color: #000;
+  }
+
+  .work-link:hover .work-arrow {
+    opacity: 1;
+    transform: translate(1px, -1px);
+  }
+
+  .film-frame:hover {
+    transform: translateY(-2px);
+    box-shadow:
+      inset 0 0 0 1px rgba(0, 0, 0, 0.06),
+      0 2px 4px rgba(0, 0, 0, 0.05),
+      0 18px 30px -16px rgba(0, 0, 0, 0.45);
+  }
+
+  .film-frame:hover .film-video {
+    transform: scale(1.02);
+  }
+
+  .film-control:hover {
+    background: rgba(18, 18, 18, 0.72);
+  }
+
+  .film-control[aria-pressed='true']:hover {
+    background: #fff;
   }
 
   .social-link:hover {

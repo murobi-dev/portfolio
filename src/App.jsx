@@ -1,11 +1,12 @@
 import { useRef } from 'react'
 import { AvailabilityPill, ChatButton } from './components/Actions'
+import { MotionReel } from './components/MotionReel'
 import { Seal } from './components/Seal'
 import { Socials } from './components/Socials'
 import { StackRow } from './components/StackRow'
 import { WorkList } from './components/WorkList'
 import { usePointerGlow } from './hooks/usePointerGlow'
-import { profile, work } from './content'
+import { motion, profile, work } from './content'
 
 // One ordered cascade for the whole page, in milliseconds. Reading them in a
 // single place is the only way to keep the rhythm even.
@@ -18,8 +19,10 @@ const delay = {
   actions: 330,
   work: 410,
 }
-// The footer follows the last work entry, however many there are.
-delay.socials = delay.work + work.length * WORK_STEP
+// Each block follows the last item of the one above, however many there are:
+// the motion section's heading, description, then one step per film.
+delay.motion = delay.work + work.length * WORK_STEP
+delay.socials = delay.motion + (2 + motion.videos.length) * WORK_STEP
 delay.seal = delay.socials + 80
 
 const at = (ms) => ({ '--d': `${ms}ms` })
@@ -79,6 +82,8 @@ export default function App() {
         </div>
 
         <WorkList baseDelay={delay.work} step={WORK_STEP} />
+
+        <MotionReel baseDelay={delay.motion} step={WORK_STEP} />
 
         <footer className="mt-auto flex items-end justify-between gap-6 pt-16">
           <Socials style={at(delay.socials)} />
