@@ -3,7 +3,7 @@
 
 export const profile = {
   name: 'Ladslaus',
-  email: 'ladslausmurobi@gmail.com',
+  email: 'contact@ladslaus.dev',
   // Rendered as inline segments. `keep` blocks a line break inside a segment,
   // so narrow screens never strand "AI-" alone at the end of a line.
   headline: [
