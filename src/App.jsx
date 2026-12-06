@@ -71,7 +71,7 @@ export default function App() {
 
         <p
           style={at(delay.bio)}
-          className="reveal mt-4 max-w-[521px] text-pretty text-[15px] italic leading-[1.6] tracking-[-0.02em] text-black/50 md:mt-[15px] md:text-base"
+          className="reveal mt-4 max-w-[521px] text-pretty text-[14px] italic leading-[1.6] tracking-[-0.02em] text-black/50 md:mt-[15px] md:text-[15px]"
         >
           {profile.bio}
         </p>
